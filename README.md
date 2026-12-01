@@ -62,4 +62,4 @@ See [`cloud-terraform-alignment-analysis.md`](cloud-terraform-alignment-analysis
 - **`secretsmanager_secret` FQCN inconsistency** across every repo (module lives in `community.aws`; `amazon.aws` ships only a lookup + a dangling redirect).
 - **`amazon.cloud` is unused** by all repos, yet is the only collection with `wafv2_logging_configuration`.
 
-> Note: `Research` is a private repo — the SaaS repos are internal Red Hat.
+> Note: Jira epics from the Nebula Team for this work: ACA-7184, ACA-7206
